@@ -80,9 +80,13 @@ Open http://localhost:5173/ in your browser.
 5. Click **Start fire** to begin the incident.
 6. Observe how the fire spreads through the town and surrounding terrain.
 
-[INSERT INCIDENT SETUP SCREENSHOT HERE]
+![Incident Setup](https://github.com/user-attachments/assets/326f88b5-cd90-4309-a00b-219a48e24788)
 
-*Figure 1: Incident configuration and town generation.*
+*Figure 1(a): Incident configuration and town generation.*
+
+![Fire Crew Configuration](https://github.com/user-attachments/assets/6048ebc9-7f82-484c-bd1d-1e64afc942c9)
+
+*Figure 1(b): Fire crew configuration.*
 
 ## 5. Command Center
 
@@ -102,7 +106,13 @@ The dashboard displays:
 
 The Live Status by Area panel provides additional information about hospitals, schools, houses, shops, fuel stations, parks and roads.
 
-[INSERT COMMAND CENTER SCREENSHOT HERE]
+![FireSimulator Command Center](https://github.com/user-attachments/assets/ebf9a6e7-3869-4fd8-b776-e4c00166835c)
+
+*Figure 2(a): FireSimulator 3D Incident Command Center.*
+
+![Live Status and Incident Log](https://github.com/user-attachments/assets/7af38888-c5e1-49d6-b0d0-63ca71d8ce1e)
+
+*Figure 2(b): Live status by area and incident log.*
 
 *Figure 2: FireSimulator 3D Incident Command Center displaying fire spread, population safety metrics and emergency response priorities.*
 
@@ -140,7 +150,7 @@ The Response Priorities panel ranks threatened locations according to population
 3. The system assigns available crews based on response priorities.
 4. Monitor crew availability and incident statistics.
 
-[INSERT CREW DISPATCH SCREENSHOT HERE]
+![Emergency Response and Crew Dispatch](https://github.com/user-attachments/assets/ebf9a6e7-3869-4fd8-b776-e4c00166835c)
 
 *Figure 3: Emergency response prioritization and firefighting crew management.*
 
@@ -161,7 +171,7 @@ The dashboard provides:
 
 Users can filter incidents by time range, incident source and response type.
 
-[INSERT ADMIN DASHBOARD SCREENSHOT HERE]
+![FireSimulator Admin Dashboard](https://github.com/user-attachments/assets/5880e817-3e35-43d1-a15a-c02c26fe5262)
 
 *Figure 4: Admin Dashboard displaying historical incident analytics and population outcomes.*
 
